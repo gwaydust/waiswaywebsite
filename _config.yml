@@ -3,7 +3,7 @@ title: Wai Way
 email: info@waisway.com
 url: https://waisway.com
 description: "US-based digital engineering and intelligent automation partner for luxury retail, e-commerce, aviation, healthcare, and enterprise operations."
-keywords: "Retail digital commerce, e-commerce modernization, aviation and healthcare mobile apps, enterprise automation, RPA, practical AI solutions, Portland Oregon"
+keywords: "Retail digital commerce, e-commerce modernization, aviation and healthcare mobile apps, enterprise automation, RPA, practical AI solutions, Houston Texas"
 skills: "Retail & E-Commerce Platforms · Enterprise Automation · Practical AI"
 meta_author: Wai Way
 
@@ -46,15 +46,15 @@ social:
 
 # Location & Contact (US Headquarters)
 address:
-  - line: <b>Portland, Oregon</b>
+  - line: <b>Houston, Texas</b>
   - line: Serving Enterprises Worldwide
-  - line: Pacific Time (Monday – Friday)
+  - line: Central Time (Monday – Friday)
   - line:
   - line: 'Phone: <a href="tel:+19166207205">+1 (916) 620-7205</a>'
   - line: 'Email: <a href="mailto:info@waisway.com">info@waisway.com</a>'
 
 # Credits content
-credits: 'Based in Portland, Oregon—delivering resilient digital platforms, workflow automation, and practical AI for retail, commerce, healthcare, and regulated industries worldwide.'
+credits: 'Based in Houston, Texas—delivering resilient digital platforms, workflow automation, and practical AI for retail, commerce, healthcare, and regulated industries worldwide.'
 
 # Build settings
 markdown: kramdown
