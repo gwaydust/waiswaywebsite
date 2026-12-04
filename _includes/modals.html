@@ -1,48 +1,47 @@
- <!-- Portfolio Modals -->
- {% for post in site.posts %}
-    <div class="portfolio-modal modal fade" id="portfolioModal-{{ post.modal-id }}" tabindex="-1" role="dialog" aria-hidden="true">
-        <div class="modal-content">
-            <div class="close-modal" data-dismiss="modal">
-                <div class="lr">
-                    <div class="rl">
-                    </div>
-                </div>
+<!-- Portfolio Modals -->
+{% for post in site.posts %}
+<div class="modal-backdrop" id="portfolioModal-{{ post.modal-id }}" role="dialog" aria-modal="true" aria-labelledby="modalTitle-{{ post.modal-id }}" hidden>
+    <div class="modal-dialog">
+        <button type="button" class="modal-close" data-modal-close aria-label="Close modal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+
+        <div class="modal-body">
+            <span class="portfolio-sector">{{ post.sector | default: "Case Study" }}</span>
+            <h2 id="modalTitle-{{ post.modal-id }}" class="modal-title">{{ post.title }}</h2>
+
+            {% if post.description %}
+            <p class="modal-description">{{ post.description }}</p>
+            {% endif %}
+
+            {% if post.tags %}
+            <div class="tag-list modal-tags">
+                {% for tag in post.tags %}
+                <span class="tag">{{ tag }}</span>
+                {% endfor %}
             </div>
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-8 col-lg-offset-2">
-                        <div class="modal-body">
-                            <h2>{{ post.title }}</h2>
-                            <hr class="star-primary">
-                            <img src="img/portfolio/{{ post.img }}" class="img-responsive img-centered" alt="{{ post.alt }}">
-                            {% if post.description %}
-                                <p>{{ post.description }}</p>
-                            {% endif %}
-                            <ul class="list-inline item-details">
-                                {% if post.client %}
-                                    <li>Client:
-                                        <strong>{{ post.client }}
-                                        </strong>
-                                    </li>
-                                {% endif %}
-                                {% if post.project-date %}
-                                    <li>Date:
-                                        <strong>{{ post.project-date }}
-                                        </strong>
-                                    </li>
-                                {% endif %}
-                                {% if post.category %}
-                                    <li>Service:
-                                        <strong>{{ post.category }}
-                                        </strong>
-                                    </li>
-                                {% endif %}
-                            </ul>
-                            <button type="button" class="btn btn-default" data-dismiss="modal"><i class="fa fa-times"></i> Close</button>
-                        </div>
-                    </div>
+            {% endif %}
+
+            <dl class="modal-details">
+                {% if post.client %}
+                <div class="modal-detail-row">
+                    <dt>Clients / Scope</dt>
+                    <dd>{{ post.client }}</dd>
                 </div>
+                {% endif %}
+                {% if post.category %}
+                <div class="modal-detail-row">
+                    <dt>Services</dt>
+                    <dd>{{ post.category }}</dd>
+                </div>
+                {% endif %}
+            </dl>
+
+            <div class="modal-footer">
+                <a href="#contact" class="btn btn-primary" data-modal-close>Discuss a Similar Project</a>
+                <button type="button" class="btn btn-ghost-dark" data-modal-close>Close</button>
             </div>
         </div>
     </div>
+</div>
 {% endfor %}

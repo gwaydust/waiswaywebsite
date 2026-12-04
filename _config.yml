@@ -1,10 +1,10 @@
 # Site settings
 title: Wai Way
 email: info@waisway.com
-url: https://gwaydust.github.io/waiswaywebsite/
-description: "Solutions in Mobile and Web development, Devops Automation and RPA."
-keywords: "Mobile development, web development, Devops, Test Automation, RPA"
-skills: "Mobile and Web development. Devops Automation and RPA"
+url: https://waisway.com
+description: "US-based digital engineering and intelligent automation partner for luxury retail, e-commerce, aviation, healthcare, and enterprise operations."
+keywords: "Retail digital commerce, e-commerce modernization, aviation and healthcare mobile apps, enterprise automation, RPA, practical AI solutions, Portland Oregon"
+skills: "Retail & E-Commerce Platforms · Enterprise Automation · Practical AI"
 meta_author: Wai Way
 
 # Google webmaster tools
@@ -14,10 +14,10 @@ google_verify:
 bing_verify:
 
 # Contact form:
-# - static : pass through formspree.io to validate email sending
+# - static : modern static contact section (set formspree_id to your Formspree form ID, e.g. xabcdefg, when ready)
 # - disqus : replace contact form by disqus thread
-# - comment the line below if you want to stick with the default PHP contact form
 contact: static
+formspree_id:
 
 # If you use disqus you need disqus shortname
 # https://help.disqus.com/customer/portal/articles/466208
@@ -25,42 +25,36 @@ disqus_shortname: myshortname
 
 # Color settings (hex-codes without the leading hash-tag)
 color:
-  primary: 029BDF #80B3FF
-  primary-rgb: "2,155,223" #"128,179,255"
-  secondary: 2c3e50 #FD6E8A
-  secondary-dark: 233140 #A2122F
+  primary: 029BDF
+  primary-rgb: "2,155,223"
+  secondary: 1e293b
+  secondary-dark: 070b14
 
 # Footer settings
 footer:
   copyright: Wai's Way Tech
-  location: Locations
-  social: Around the Web
-  credits: Technology
+  location: Location
+  social: Connect
+  credits: Wai's Way Technology
 
-# Social networks usernames (many more available: google-plus, flickr, dribbble, pinterest, instagram, tumblr, linkedin, etc.)
+# Social networks usernames
 social:
   - title: stack-overflow
     url: https://stackoverflow.com/users/524607/gway
   - title: github
     url: http://github.com/gwaydust
 
-# Postal address (add as many lines as necessary)
+# Location & Contact (US Headquarters)
 address:
-  - line: <b>Hong Kong Office</b> <a href="https://maps.app.goo.gl/g5GREyZCxyrkqNt39"><i class="fa fa-map-marker"></i></a>
-  - line: "714 Prince Edward Rd E, Rm. 32, 17/F, Chiap King Industrial Building"
-  - line: San Po Kong, Kowloon, Hong Kong 
+  - line: <b>Portland, Oregon</b>
+  - line: Serving Enterprises Worldwide
+  - line: Pacific Time (Monday – Friday)
   - line:
-  - line: <b>US Office</b> <a href="https://goo.gl/maps/woQaTfrZMXzEP6gHA"><i class="fa fa-map-marker"></i></a>
-  - line: 11923 NE Sumner St, STE 887567
-  - line: Portland, Oregon, 97250, USA 
-  - line:
-  - line: <i class="fa fa-phone"></i> 1-916-620-7205 
-  - line: <i class="fa fa-phone"></i> +852-9823-9016 
-  - line: <i class="fa fa-envelope"></i> <a href="mailto:info@waisway.com">info@waisway.com</a>
-
+  - line: 'Phone: <a href="tel:+19166207205">+1 (916) 620-7205</a>'
+  - line: 'Email: <a href="mailto:info@waisway.com">info@waisway.com</a>'
 
 # Credits content
-credits: 'This Website is powered by <a href="http://startbootstrap.com">Bootstrap</a> and <a href="https://jekyllrb.com/">Jekyll</a>.'
+credits: 'Based in Portland, Oregon—delivering resilient digital platforms, workflow automation, and practical AI for retail, commerce, healthcare, and regulated industries worldwide.'
 
 # Build settings
 markdown: kramdown
