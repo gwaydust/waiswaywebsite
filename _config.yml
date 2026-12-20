@@ -39,6 +39,8 @@ footer:
 
 # Social networks usernames
 social:
+  - title: youtube
+    url: https://www.youtube.com/@waiswaytools
   - title: stack-overflow
     url: https://stackoverflow.com/users/524607/gway
   - title: github
