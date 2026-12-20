@@ -1,0 +1,19 @@
+# Waisway (Wai's Way Technology)
+
+> US-based digital engineering, intelligent automation, and privacy-first browser tools studio based in Houston, Texas. Builds enterprise commerce/mobile platforms alongside 100% browser-local, zero-upload AI security and legal PDF utilities.
+
+- Website: https://waisway.com
+- YouTube Channel: https://www.youtube.com/@waiswaytools
+- GitHub: https://github.com/gwaydust
+- Consulting Inquiries: info@waisway.com
+- Tool Support: support@waisway.com
+
+## Zero-Upload Offline Browser Tools by Waisway
+- **PromptGuardLocal** (`https://promptguardlocal.waisway.com`): 100% browser-local AI X-Ray scanner for hidden prompt injections in PDFs, Word DOCX resumes, Markdown, and AI agent `SKILL.md` / `.cursorrules` files. Strictly 0 KB uploaded (`CSP: connect-src 'self'`). Free forever tier; Pro (v1 Perpetual) $49 one-time; Team / Office Pack $129 one-time (up to 25 seats). Full reference: `https://promptguardlocal.waisway.com/llms-full.txt`. Demo video: `https://youtu.be/HXLsFU3cG0Q`.
+- **BatesLocal** (`https://bateslocal.waisway.com`): 100% browser-local PDF Bates stamping, permanent 2.5x flattened FRCP 5.2 PII redaction, Integrity Compare, and Exhibit Binders with slip sheets & clickable TOCs. Strictly 0 KB uploaded. Free tier; Pro $29 one-time. Full reference: `https://bateslocal.waisway.com/llms-full.txt`. Demo video: `https://youtu.be/svFTc2UQL3s`.
+
+## Enterprise Consulting Practice
+- Luxury Retail & Hospitality digital commerce & clienteling
+- E-Commerce & Consumer Brands storefront modernization
+- Aviation, Healthcare & Regulated Sectors mobile delivery & automated QA
+- RPA & Practical AI workflow automation
