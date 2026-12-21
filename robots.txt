@@ -1,17 +1,51 @@
+# Robots policy for Waisway (https://waisway.com)
+# AI / LLM context index: https://waisway.com/llms.txt
+
 User-agent: *
 Allow: /
 
-User-agent: GPTBot
-Allow: /
-
+# Live AI search, citation & user-fetch crawlers (AEO/GEO)
 User-agent: OAI-SearchBot
 Allow: /
 
-User-agent: ClaudeBot
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
 Allow: /
 
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
+# AI training & model knowledge crawlers (GEO brand recall)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
 User-agent: Google-Extended
 Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+Sitemap: https://waisway.com/sitemap.xml
