@@ -11,7 +11,7 @@ meta_author: Wai Way
 google_verify:
 
 # https://ssl.bing.com/webmaster/configure/verify/ownership Option 2 content= goes here
-bing_verify:
+bing_verify: 2A0C38CC7492BE7A2FDB3FE5B9D7067B
 
 # Contact form:
 # - static : modern static contact section (set formspree_id to your Formspree form ID, e.g. xabcdefg, when ready)
