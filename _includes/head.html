@@ -13,9 +13,10 @@
 
     <!-- Open Graph / Social -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="{{ site.title }} — {{ site.skills }}">
+    <meta property="og:site_name" content="Waisway">
+    <meta property="og:title" content="{{ site.title }} — {{ site.skills | escape }}">
     <meta property="og:description" content="{{ site.description }}">
-    <meta property="og:url" content="{{ site.url }}">
+    <meta property="og:url" content="{{ page.url | replace:'index.html','' | prepend: site.url }}">
     <meta property="og:image" content="{{ site.url }}/img/logo.png">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="{{ site.title }}">
@@ -32,4 +33,5 @@
 
     <!-- Site Stylesheet -->
     <link rel="stylesheet" href="style.css">
+    {% if page.url == "/" or page.url == "/index.html" %}{% include schema.html %}{% endif %}
 </head>

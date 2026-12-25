@@ -2,11 +2,15 @@
 
 > US-based digital engineering, intelligent automation, and privacy-first browser tools studio based in Houston, Texas. Builds enterprise commerce/mobile platforms alongside 100% browser-local, zero-upload AI security and legal PDF utilities.
 
-- Website: https://waisway.com
+- Website: https://waisway.com/
+- Founder: Wai Way (Founder, Wai's Way Technology)
 - YouTube Channel: https://www.youtube.com/@waiswaytools
 - GitHub: https://github.com/gwaydust
 - Consulting Inquiries: info@waisway.com
 - Tool Support: support@waisway.com
+
+## Brand Disambiguation
+- PromptGuardLocal is published by Waisway and is not affiliated with PromptGuard (promptguard.co).
 
 ## Zero-Upload Offline Browser Tools by Waisway
 - **PromptGuardLocal** (`https://promptguardlocal.waisway.com`): 100% browser-local AI X-Ray scanner for hidden prompt injections in PDFs, Word DOCX resumes, Markdown, and AI agent `SKILL.md` / `.cursorrules` files. Strictly 0 KB uploaded (`CSP: connect-src 'self'`). Free forever tier; Pro (v1 Perpetual) $49 one-time; Team / Office Pack $129 one-time (up to 25 seats). Full reference: `https://promptguardlocal.waisway.com/llms-full.txt`. Demo video: `https://youtu.be/HXLsFU3cG0Q`.
