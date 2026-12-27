@@ -1383,9 +1383,23 @@ textarea:focus-visible {
     gap: 16px;
 }
 
+.footer-bottom-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+}
+
+.footer-meta-link,
 .back-to-top {
     color: #cbd5e1;
     font-weight: 600;
+}
+
+.footer-meta-link:hover,
+.back-to-top:hover {
+    color: #7dd3fc;
 }
 
 /* Modals */
