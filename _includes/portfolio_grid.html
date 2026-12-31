@@ -10,7 +10,7 @@
         </div>
 
         <div class="portfolio-grid" data-animate="stagger-grid">
-            {% for post in site.posts %}
+            {% for post in site.data.portfolio %}
             <article class="portfolio-card" data-animate="stagger-item">
                 <div class="portfolio-card-top">
                     <span class="portfolio-sector">{{ post.sector | default: "Case Study" }}</span>

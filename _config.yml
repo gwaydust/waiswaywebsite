@@ -61,3 +61,11 @@ credits: 'Based in Houston, Texas—delivering resilient digital platforms, work
 # Build settings
 markdown: kramdown
 permalink: pretty
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .jekyll-cache
+  - README.md
+  - orphanage.md
