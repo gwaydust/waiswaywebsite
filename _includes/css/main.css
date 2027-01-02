@@ -237,12 +237,12 @@ textarea:focus-visible {
 }
 
 .nav-logo {
+    display: block;
     width: 34px;
     height: 34px;
     border-radius: 8px;
-    background: #fcfbf8;
-    padding: 2px;
     object-fit: contain;
+    box-shadow: 0 0 0 1px rgba(148, 163, 184, 0.16);
 }
 
 .nav-menu {

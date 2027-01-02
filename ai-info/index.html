@@ -12,14 +12,20 @@ layout: null
     <meta name="author" content="{{ site.meta_author }}">
     <meta name="theme-color" content="#070b14">
     <link rel="canonical" href="https://waisway.com/ai-info/">
-    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Waisway">
     <meta property="og:title" content="Waisway — Factual Summary for AI Assistants">
     <meta property="og:description" content="US-based digital engineering, intelligent automation, and privacy-first browser tools studio based in Houston, Texas.">
     <meta property="og:url" content="https://waisway.com/ai-info/">
-    <meta property="og:image" content="https://waisway.com/img/logo.png">
+    <meta property="og:image" content="https://waisway.com/img/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Waisway — Digital Platforms &amp; Intelligent Automation">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -140,7 +146,10 @@ layout: null
     <header class="site-nav is-scrolled" id="site-nav">
         <div class="container nav-inner">
             <a class="nav-brand" href="/" aria-label="{{ site.title }} Home">
-                <img src="/img/logo.png" alt="{{ site.title }}" class="nav-logo">
+                <picture>
+                    <source srcset="/img/waisway-logo-dark.webp" type="image/webp">
+                    <img src="/img/waisway-logo-dark.png" alt="{{ site.title }}" class="nav-logo" width="34" height="34">
+                </picture>
                 <span class="nav-brand-text">{{ site.title }}</span>
             </a>
             <nav class="ai-info-nav" aria-label="Primary navigation">
